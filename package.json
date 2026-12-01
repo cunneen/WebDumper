@@ -1,10 +1,21 @@
 {
   "name": "@cunneen/webdumper",
   "version": "1.0.4",
-  "description": "",
+  "description": "A tool for scraping, dumping and unpacking (webpacked) javascript source files.",
+  "homepage": "https://github.com/cunneen/WebDumper#readme",
+  "bugs": {
+    "url": "https://github.com/cunneen/WebDumper/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cunneen/WebDumper.git"
+  },
+  "license": "ISC",
+  "author": "Mike Cunneen <cunneen@users.noreply.github.com>",
+  "type": "commonjs",
   "main": "dist/index.js",
   "bin": {
-    "webdumper": "./dist/index.js"
+    "webdumper": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -14,8 +25,6 @@
     "release-changelog": "git-cliff --unreleased --prepend CHANGELOG.md --tag ",
     "release": "dotenvx run release-it -- -i -u"
   },
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "@types/node": "^16.0.0",
     "@types/yargs": "^17.0.1",
