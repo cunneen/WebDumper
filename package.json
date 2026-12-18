@@ -39,7 +39,7 @@
     "@dotenvx/dotenvx": "^2.38.2",
     "@typescript-eslint/eslint-plugin": "^4.28.1",
     "@typescript-eslint/parser": "^4.28.1",
-    "eslint": "^7.30.0",
+    "eslint": "^10.17.0",
     "git-cliff": "^2.14.2",
     "husky": "^9.1.7",
     "release-it": "^21.1.3",
